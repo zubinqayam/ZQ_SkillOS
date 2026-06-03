@@ -1,0 +1,32 @@
+# ZQ-ALGA — Autonomous Logic & Governance Agent
+# Format: SkillOS S3 v0.1.0-sprint0-rc2
+
+meta:
+  id: zq-alga
+  version: "0.1.0"
+  author: "Zubin Qayam"
+  classification: platform
+
+runtime:
+  engine: python
+  timeout_ms: 30000
+  max_compute_cost_usd: 0.25
+
+dependencies: []
+
+description: |
+  ZQ-ALGA performs autonomous logic analysis, code review,
+  and governance validation on skill manifests and codebases.
+  It operates as the primary AI analysis layer in the 4-stage
+  validation pipeline (Stage 3 — AI Review).
+
+capabilities:
+  - logic_analysis
+  - code_review
+  - governance_validation
+
+provider:
+  primary: openai
+  model: gpt-4o
+  fallback: anthropic
+  fallback_model: claude-3-5-sonnet-20241022
